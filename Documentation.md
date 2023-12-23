@@ -1,5 +1,4 @@
-# Documentation
-> Commands used to make this work
+# External commands
 
 mkvaudur is a simple rust cli program that uses mediainfo, ffprobe, and ffmpeg commands to match the duration of audio tracks to a corresponding video track.
 
