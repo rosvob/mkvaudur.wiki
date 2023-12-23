@@ -33,9 +33,7 @@ Thanks [llogan](https://superuser.com/users/110524/llogan) over on superuser for
 
 Ffprobe is used to detect the sample rate and channel layout of audio tracks which are both needed for generating a silent audio file that can be properly concatenated.
 
-    ffprobe -v error -select_streams a:{track_typeorder} -show_entries stream=sample_rate -of csv=p=0
-
-    ffprobe -v error -select_streams a:{track_typeorder} -show_entries stream=channel_layout -of csv=p=0
+    ffprobe -v error -select_streams a:{track_typeorder} -show_entries stream=sample_rate,channel_layout -of csv=p=0
 
 
 ## mediainfo
