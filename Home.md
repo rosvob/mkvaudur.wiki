@@ -41,3 +41,7 @@ Ffprobe is used to detect the sample rate and channel layout of audio tracks whi
 All other required track info is taken from mediainfo
 
     mediainfo --Output=JSON {input_file.ext}
+
+# Testing
+
+This repository has two integration tests that test appending and trimming audio respectively. Two short .mkv files are used with low-res black video of differing duration. The test file has both lossy as lossless audio, the reference file only a video track. This file arrangement allows for testing the --reference option and minimizes the required amount of storage for the tests. All resulting files are automatically deleted after testing for their duration.
